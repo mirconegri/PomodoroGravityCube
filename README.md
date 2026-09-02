@@ -4,6 +4,8 @@
 [![C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
+> 🌐 **<a href="https://pomodorogravitycube.mirconegri.com" target="_blank">Visit the project website</a>**
+
 A buttonless Arduino-based Pomodoro timer housed in a handcrafted wooden shell. The device reads its own orientation via an accelerometer — flipping it to a different face starts a different countdown. No buttons, no touchscreen, no app required.
 
 Built as an alternative to software timers that compete for screen real estate and attention. A physical object on a desk, with no screen of its own, is a more effective focus anchor than yet another browser tab or phone notification.
