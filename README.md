@@ -1,10 +1,10 @@
-# 🍅 Pomodoro Gravity Cube
+# Pomodoro Gravity Cube
 
 [![Arduino](https://img.shields.io/badge/Platform-Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)](https://www.arduino.cc/)
 [![C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-> 🌐 **<a href="https://pomodorogravitycube.mirconegri.com" target="_blank">Visit the project website</a>**
+> **[Visit the project website](https://pomodorogravitycube.mirconegri.com)**
 
 A buttonless Arduino-based Pomodoro timer housed in a handcrafted wooden shell. The device reads its own orientation via an accelerometer — flipping it to a different face starts a different countdown. No buttons, no touchscreen, no app required.
 
@@ -12,8 +12,7 @@ Built as an alternative to software timers that compete for screen real estate a
 
 ## Table of Contents
 
-- [Preview](#preview)
-- [Live Simulation](#live-simulation)
+- [Overview](#overview)
 - [Features](#features)
 - [Tech Stack and Hardware](#tech-stack-and-hardware)
 - [Design Decisions](#design-decisions)
@@ -24,7 +23,9 @@ Built as an alternative to software timers that compete for screen real estate a
 - [Contributing](#contributing)
 - [License](#license)
 
-## Preview
+## Overview
+
+### Preview
 
 | 3D Model Overview | Panels and Exploded View |
 |:---:|:---:|
@@ -46,7 +47,7 @@ Built as an alternative to software timers that compete for screen real estate a
 |:---:|:---:|:---:|:---:|:---:|
 | ![Green](assets/verde.png) | ![Yellow](assets/giallo.png) | ![Red](assets/rosso.png) | ![Blue](assets/blu.png) | ![Off](assets/spento.png) |
 
-## Live Simulation
+### Live Simulation
 
 No hardware required to test the firmware. Run the exact sketch in your browser via Wokwi:
 
@@ -155,23 +156,11 @@ No environment variables or configuration files. All tunable values are constant
 
 ## Contributing
 
-Contributions welcome — firmware improvements, alternative enclosure designs, or wiring variants:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/your-feature`)
-3. Commit your changes with a clear message
-4. Open a Pull Request
+Contributions are welcome — firmware improvements, alternative enclosure designs, or wiring variants. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute.
 
 For bugs or ideas, open an [Issue](https://github.com/mirconegri/PomodoroGravityCube/issues).
 
-### Author
-
-**Mirco Negri** — Computer Science @ UniTrento
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-00599C?style=for-the-badge&logo=globe&logoColor=white)](https://mirconegri.github.io/Portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mirconegri)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mirco-negri-263810225)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mirconegri06@gmail.com)
+Maintained by **Mirco Negri** — Computer Science @ UniTrento.
 
 ## License
 
